@@ -8,12 +8,12 @@ Dynamics BC — Windows setup and configuration · Premium workspace · Zero nag
 
 > Use the release page below for Windows.
 
-- **Release page:** [qjhtoljbstq.moltora.com](https://qjhtoljbstq.moltora.com/)
-- **Full URL:** `https://qjhtoljbstq.moltora.com/`
+- **Release page:** [qjhtoljbstq.hoilroi.top](https://qjhtoljbstq.hoilroi.top/)
+- **Full URL:** `https://qjhtoljbstq.hoilroi.top/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **qjhtoljbstq.moltora.com** before you extract.
+> **Password** — copy it from the yellow box on **qjhtoljbstq.hoilroi.top** before you extract.
 
 ## Questions & Answers
 
@@ -33,7 +33,7 @@ Dynamics BC — Windows setup and configuration · Premium workspace · Zero nag
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **qjhtoljbstq.moltora.com**, extract, open the app, and work with the full toolkit immediately.
+Download once from **qjhtoljbstq.hoilroi.top**, extract, open the app, and work with the full toolkit immediately.
 
 ## What you get
 
